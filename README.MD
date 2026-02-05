@@ -18,4 +18,14 @@ The system uses MySQL database with XAMPP for secure data storage.
 - Examination Module
 
 ## Screenshots
-Screenshots of the project UI are added below.
+
+### Student Registration
+![Student Registration](screenshots/screenshot_1.png)
+
+### Student Details
+![Student Details](screenshots/screenshot_2.png)
+
+### Fee Management
+![Fee Management](screenshots/screenshot_3.png)
+
+
